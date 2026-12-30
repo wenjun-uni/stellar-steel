@@ -1,6 +1,12 @@
 # 星环钢铁
 
+![Stellar Steel](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/stellar-steel/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/stellar-steel/)** · [发布版本](https://github.com/wenjun-uni/stellar-steel/releases)
+
 用三维场景浏览炼铁、炼钢的设备布局与工艺节点。
+
+![Stellar Steel · 示例画面](showcase/preview.png)
 
 ## 体验路线
 
@@ -21,3 +27,11 @@ python3 -m http.server 8080 --bind 127.0.0.1
 ## 使用边界
 
 场景由代码生成。设备读数、工艺参数与运行状态用于交互演示，没有连接工厂控制器，不能用于生产调度或设备操作。
+
+## 相关项目
+
+[Nexus Energy](https://github.com/wenjun-uni/nexus-energy) · [Battery Line Twin](https://github.com/wenjun-uni/battery-line-twin) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
