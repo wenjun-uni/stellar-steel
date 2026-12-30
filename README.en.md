@@ -2,7 +2,7 @@
 
 ![Stellar Steel](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/stellar-steel/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/stellar-steel/)** · [Releases](https://github.com/wenjun-uni/stellar-steel/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/stellar-steel/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/stellar-steel/)** · [Releases](https://github.com/wenjun-uni/stellar-steel/releases)
 
 Explore an ironmaking and steelmaking plant in a procedural 3D scene. Select equipment from the process list, move the camera to a station and read the related explanation.
 

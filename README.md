@@ -2,7 +2,7 @@
 
 ![Stellar Steel](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/stellar-steel/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/stellar-steel/)** · [发布版本](https://github.com/wenjun-uni/stellar-steel/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/stellar-steel/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/stellar-steel/)** · [发布版本](https://github.com/wenjun-uni/stellar-steel/releases)
 
 用三维场景浏览炼铁、炼钢的设备布局与工艺节点。
 
